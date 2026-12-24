@@ -1,0 +1,70 @@
+{
+  "sp_portal": [
+    {
+      "sys_id": "p",
+      "url_suffix": "help",
+      "title": "Employee help",
+      "homepage": "h"
+    }
+  ],
+  "sp_page": [
+    { "sys_id": "h", "id": "home", "title": "Home", "public": "false" }
+  ],
+  "sp_container": [{ "sys_id": "c", "sp_page": "h" }],
+  "sp_row": [{ "sys_id": "r", "sp_container": "c" }],
+  "sp_column": [{ "sys_id": "col", "sp_row": "r" }],
+  "sp_instance": [
+    {
+      "sys_id": "one",
+      "sp_column": "col",
+      "sp_widget": "a",
+      "sys_class_name": "sp_instance",
+      "additional_options": ""
+    },
+    {
+      "sys_id": "two",
+      "sp_column": "col",
+      "sp_widget": "b",
+      "additional_options": "open"
+    },
+    {
+      "sys_id": "three",
+      "sp_column": "col",
+      "sp_widget": "b",
+      "additional_options": "closed"
+    },
+    { "sys_id": "four", "sp_column": "col", "sp_widget": "d" }
+  ],
+  "sp_widget": [
+    {
+      "sys_id": "a",
+      "name": "Banner",
+      "template": "<h1>Help</h1>",
+      "script": "",
+      "client_script": "",
+      "link": "",
+      "css": "",
+      "public": "false"
+    },
+    {
+      "sys_id": "b",
+      "name": "Request list",
+      "template": "",
+      "script": "new GlideRecord('sc_request')",
+      "client_script": "spUtil.recordWatch()",
+      "link": "",
+      "css": "",
+      "public": "false"
+    },
+    {
+      "sys_id": "d",
+      "name": "Catalog order",
+      "template": "",
+      "script": "new CartJS()",
+      "client_script": "",
+      "link": "",
+      "css": "",
+      "public": "false"
+    }
+  ]
+}

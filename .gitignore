@@ -1,0 +1,14 @@
+reports/
+.env*
+node_modules/
+.DS_Store
+
+/lux/node_modules
+/lux/dist*/
+/lux/.now*/
+/lux/src/lux/shared/
+/lux/.aiux*/
+
+/lux/target/
+
+/lux/src/fluent/generated/

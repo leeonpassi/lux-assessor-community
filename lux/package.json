@@ -1,0 +1,19 @@
+{
+  "name": "lux-assessor",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node stage.js && now-sdk build",
+    "dev": "node stage.js && now-sdk run dev",
+    "preview": "node preview.js"
+  },
+  "dependencies": {
+    "@servicenow/aiux": "23.41.7",
+    "lit": "3.3.3"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.15.0",
+    "esbuild": "0.28.1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Lux Migration Workbench",
+  "projectId": "x-sample-luxassess-lux-assessor",
+  "basename": "lux-assessor",
+  "srcDir": "src/lux",
+  "landing": "/home",
+  "createAnalyticsApp": false,
+  "development": {
+    "token": ""
+  },
+  "experienceAcls": [
+    {
+      "decision": "allow_if",
+      "roles": [
+        "sp_admin"
+      ]
+    }
+  ]
+}

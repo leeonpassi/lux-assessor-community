@@ -1,0 +1,12 @@
+{
+  "name": "lux-assessor",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node assess.js --file examples/portal.json --portal help --out reports/sample"
+  }
+}

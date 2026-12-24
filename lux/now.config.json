@@ -1,0 +1,7 @@
+{
+  "scope": "x_sample_luxassess",
+  "name": "Lux Migration Workbench",
+  "metadataDir": "src/plugin-xmls",
+  "appOutputDir": "dist-metadata/app",
+  "packageSourceCodeOnInstance": true
+}
